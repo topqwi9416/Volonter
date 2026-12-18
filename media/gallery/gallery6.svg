@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b6e6e"/><stop offset="1" stop-color="#35b7a8"/></linearGradient>
+    <radialGradient id="glow" cx="0.75" cy="0.4" r="0.6"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="480" fill="url(#bg)"/>
+  <rect width="1200" height="480" fill="url(#glow)"/>
+  <circle cx="1090" cy="60" r="130" fill="#fff" opacity=".07"/>
+  <circle cx="600" cy="480" r="170" fill="#fff" opacity=".06"/>
+
+  <g transform="translate(790 80)">
+    <rect x="20" y="130" width="300" height="230" rx="16" fill="#fff"/>
+    <rect x="0" y="90" width="340" height="62" rx="14" fill="#f2f9f8"/>
+    <rect x="150" y="90" width="40" height="270" fill="#ff7a45"/>
+    <path d="M170 90c-40-70-110-50-80 0M170 90c40-70 110-50 80 0" fill="none" stroke="#ff7a45" stroke-width="16" stroke-linecap="round"/>
+    <path d="M170 250c-18-26-58-8-50 20 6 20 50 44 50 44s44-24 50-44c8-28-32-46-50-20z" fill="#e0527a"/>
+  </g>
+  <g fill="#fff" opacity=".85"><circle cx="640" cy="120" r="7"/><circle cx="700" cy="410" r="5"/><circle cx="1150" cy="420" r="6"/></g>
+  <g transform="translate(1100 110)"><path d="M0 -16c-10-18-36-6-30 14 5 15 30 30 30 30s25-15 30-30c6-20-20-32-30-14z" fill="#fff" opacity=".8"/></g>
+</svg>
